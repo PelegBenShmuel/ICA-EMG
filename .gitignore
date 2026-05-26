@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Output files (large data — stored in D:\Peleg\MS{rat}\IC-EMG\)
+*.npy
+*.csv
+*.log
+*.err
+
+# Figures
+*.png
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
